@@ -1,43 +1,48 @@
-- 👋 Hi, I’m @michaeldrawe
+# Hi, I'm Michael. Come on in and grab a chair!
 
-![](https://readme-typing-svg.herokuapp.com?font=Montserrat&color=49D3DF&lines=I'm+a+Frontend+Web+Developer;I'm+a+UI%2FUX+Designer;I'm+a+Mobile+Developer;)
+![I find the slow step. I ask the people stuck in it. I build the tool that fixes it.](https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=26&duration=3000&pause=900&color=49D3DF&width=640&lines=I+find+the+slow+step.;I+ask+the+people+stuck+in+it.;I+build+the+tool+that+fixes+it.)
 
-# Come on in and grab a chair!
+**Pharmacy drivers used to scroll through one giant document, hunting for the right barcode. It took about 30 seconds every time. I was one of those drivers, so I built a search box. Now it takes about 2.**
 
-## :crystal_ball: My Github Status :crystal_ball:
+That's my favorite kind of problem: small, annoying, and everybody has learned to live with it.
 
-![](https://github-readme-stats.vercel.app/api?username=michaeldrawe&show_icons=true&bg_color=45,ae11df,00daa3&title_color=fff&text_color=fff)
+## Annoying things I've fixed
 
-Can you blame me? I LOVE ALL TECH. I love building full-stack applications and sometimes I play around with Android. I love to share my resources and tips with the dev community.
+| The headache | What I built |
+| --- | --- |
+| Hunting for one barcode in a giant document | **DeliveryBoard.** Type a code, see your barcodes. 12 delivery drivers used it in 2026. |
+| Writing down every mile for taxes | **Mileage tracker.** More than 5,000 trips logged, and about 15 minutes a day back. |
+| Every state has different rules | **Case tracking app.** It won't make a document until that state's rules are confirmed. |
+| An AI that made up history | **Impossible Orders.** I stopped publishing, then redesigned it around sources I can check. |
 
-- 🔭 I’m currently working on my MERN Stack
-- 🌱 Learning Backend and APIs
-- 📫 You can reach me [michaeldrawe@gmail.com](mailto:michaeldrawe@gmail.com)
-- :link: Connect with me on [LinkedIn](https://www.linkedin.com/in/michaeldrawe)
-- [Twitter @michaeldrawe](https://twitter.com/michaeldrawe) Open to all DMs on Twitter.
+### [See how each one works](https://github.com/michaeldrawe/portfolio)
 
-## Find me around the web 🌍
+## How I learn any new system
 
-- [LinkedIn](https://www.linkedin.com/in/michaeldrawe)
-- [Twitter](https://twitter.com/michaeldrawe)
+I make two lists:
 
-## My skills 🚀
+1. **What people use most,** and the fastest way to get there.
+2. **What's in the way.**
 
-![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-![](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![](https://img.shields.io/badge/figma-0AC97F?style=for-the-badge&logo=figma&logoColor=white)
-​
+Then I work on shrinking the second list.
+
+## How I got here
+
+I cooked for the U.S. Army, answered tech support calls for about 16 years, earned a software engineering degree, and delivered prescriptions across northern Utah. I've seen a lot of slow steps.
+
+Now I'm working toward my next job: **business systems analyst**. I'm learning Salesforce, too.
+
+## What I build with
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-1A73E8?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+I decide what to build, test it and fix it. AI coding tools write most of the code.
+
+## Got a slow step that drives you crazy?
+
+[Tell me about it on LinkedIn.](https://www.linkedin.com/in/MichaelDrawe)
